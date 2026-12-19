@@ -1,6 +1,6 @@
 cask "zeroemu-app" do
-  version "0.6.0"
-  sha256 "9c16a6661ce05220d0b21615a7b01b4eac505674d0d44fb625b1e4ed9a6e7a30"
+  version "0.6.1"
+  sha256 "825435efaefeb8fe8779b09912eda493e8b66332278407b540e0c7f6b40eef30"
 
   url "https://github.com/zeroemu/zeroemu/releases/download/v#{version}/zeroemu-#{version}-aarch64-apple-darwin.app.zip"
   name "zeroemu"
